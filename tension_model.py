@@ -1,8 +1,8 @@
 """
 Tension model for triads with contour map visualization
 Usage:
-    python tension_map.py --notes C4 E4 G4 --key "C Maj"
-    python tension_map.py --freqs 261.63 329.63 392.0 --key "A Min"
+    python tension_model.py --notes C4 E4 G4 --key "C Maj"
+    python tension_model.py --freqs 261.63 329.63 392.0 --key "A Min"
 """
 
 import argparse
